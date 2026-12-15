@@ -1,8 +1,8 @@
 # Portfolio updates
 
-- [x] Update software engineer title, 4+ years experience, and master's qualification
-- [x] Add draft vision and mission after My Approach
-- [x] Replace React with Blazor Hybrid in technical expertise
-- [x] Add individual project links and new project entries
-- [x] Apply uploaded logo and favicon
-- [x] Verify the updated portfolio and links
+- [x] Change HND qualification to Computer Network Management
+- [x] Show Expert level for all listed technical skills
+- [x] Add Pharmacy Management System with its project link
+- [x] Update the CV link
+- [x] Reduce the navigation logo size
+- [x] Verify the updated portfolio

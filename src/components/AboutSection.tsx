@@ -89,7 +89,7 @@ export function AboutSection() {
                 <p className="text-gray-400">
                   Master's in Computer Science.<br />
                   BTECH in AI & Robotics.<br />
-                  HND in Computer Science.
+                  HND in Computer Network Management.
                 </p>
               </CardContent>
             </Card>

@@ -74,6 +74,13 @@ export function ProjectsSection() {
       features: ["Branch management", "Transaction tracking", "Agent oversight", "Performance reports"],
       tech: ["PHP", "JavaScript", "MySQL"],
       url: "https://ghmmbm.mcrgh.com"
+    },
+    {
+      title: "Pharmacy Management System",
+      description: "Management solution for pharmacy inventory, sales, prescriptions, and business reporting.",
+      features: ["Inventory management", "Sales tracking", "Prescription records", "Reports generation"],
+      tech: ["PHP", "JavaScript", "MySQL"],
+      url: "https://pharmasuit.mcrgh.com"
     }
   ];
 

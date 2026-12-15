@@ -35,7 +35,7 @@ export function Navigation() {
 
   
   let openResume = () => {
-    window.open("https://drive.google.com/file/d/1W1ktD5BLnoUgRjUocaVnUkdYziDJS2FW/view?usp=sharing", "_blank");
+    window.open("https://drive.google.com/file/d/1kC0IyJGfY6-YHEDHcFW1zmbGQLIuBPKk/view?usp=drive_link", "_blank");
   }
 
 
@@ -48,7 +48,7 @@ export function Navigation() {
         <a href="#home" className="text-2xl font-bold text-white flex items-center">
           {/* <span className="text-ghana-gold">MC's</span>
           <span className="text-light"> Republic</span> */}
-          <img src={republicLogo.url} alt="MC's Republic Ghana" className="h-14 w-auto rounded-sm bg-white px-2 py-1" />
+          <img src={republicLogo.url} alt="MC's Republic Ghana" className="h-12 w-auto rounded-sm bg-white px-2 py-1" />
         </a>
         
         {/* Desktop Navigation */}

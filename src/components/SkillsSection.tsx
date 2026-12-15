@@ -6,15 +6,15 @@ import {
 
 export function SkillsSection() {
   const mainSkills = [
-    { name: "Java", icon: <ServerIcon className="h-7 w-7" />, level: 90 },
-    { name: "PHP", icon: <ServerIcon className="h-7 w-7" />, level: 85 },
-    { name: "JavaScript", icon: <Code2Icon className="h-7 w-7" />, level: 80 },
-    { name: "C#", icon: <Code2Icon className="h-7 w-7" />, level: 75 },
-    { name: "HTML/CSS", icon: <LayoutIcon className="h-7 w-7" />, level: 90 },
-    { name: "SQL", icon: <DatabaseIcon className="h-7 w-7" />, level: 85 },
-    { name: "Blazor Hybrid", icon: <SquareCodeIcon className="h-7 w-7" />, level: 70 },
-    { name: "Mobile Dev", icon: <PhoneIcon className="h-7 w-7" />, level: 65 },
-    { name: "Desktop Dev", icon: <LaptopIcon className="h-7 w-7" />, level: 75 },
+    { name: "Java", icon: <ServerIcon className="h-7 w-7" />, level: 100 },
+    { name: "PHP", icon: <ServerIcon className="h-7 w-7" />, level: 100 },
+    { name: "JavaScript", icon: <Code2Icon className="h-7 w-7" />, level: 100 },
+    { name: "C#", icon: <Code2Icon className="h-7 w-7" />, level: 100 },
+    { name: "HTML/CSS", icon: <LayoutIcon className="h-7 w-7" />, level: 100 },
+    { name: "SQL", icon: <DatabaseIcon className="h-7 w-7" />, level: 100 },
+    { name: "Blazor Hybrid", icon: <SquareCodeIcon className="h-7 w-7" />, level: 100 },
+    { name: "Mobile Dev", icon: <PhoneIcon className="h-7 w-7" />, level: 100 },
+    { name: "Desktop Dev", icon: <LaptopIcon className="h-7 w-7" />, level: 100 },
   ];
 
   return (
@@ -50,9 +50,8 @@ export function SkillsSection() {
                       style={{ width: `${skill.level}%` }}
                     ></div>
                   </div>
-                  <div className="flex justify-between mt-1">
-                    <span className="text-xs text-gray-400">Beginner</span>
-                    <span className="text-xs text-gray-400">Expert</span>
+                  <div className="flex justify-end mt-1">
+                    <span className="text-xs font-medium text-ghana-gold">Expert</span>
                   </div>
                 </div>
               </div>
