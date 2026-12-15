@@ -3,6 +3,7 @@ import { useState, useEffect } from 'react';
 import { Menu, X } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { Button } from '@/components/ui/button';
+import republicLogo from '@/assets/republic_logo.png.asset.json';
 // import '@/App.css';
 
 export function Navigation() {
@@ -47,7 +48,7 @@ export function Navigation() {
         <a href="#home" className="text-2xl font-bold text-white flex items-center">
           {/* <span className="text-ghana-gold">MC's</span>
           <span className="text-light"> Republic</span> */}
-          <img src="../public/mcr_logo.jpg" className='w-20 h-15'></img>
+          <img src={republicLogo.url} alt="MC's Republic Ghana" className="h-14 w-auto rounded-sm bg-white px-2 py-1" />
         </a>
         
         {/* Desktop Navigation */}

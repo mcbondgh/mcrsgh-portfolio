@@ -1,5 +1,5 @@
 
-import { Briefcase, GraduationCap, Map } from 'lucide-react';
+import { Briefcase, Eye, GraduationCap, Map, Target } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
 import { Separator } from '@/components/ui/separator';
 
@@ -18,7 +18,7 @@ export function AboutSection() {
             </h2>
             
             <p className="text-gray-300">
-              I'm a web developer with 3 years of experience in building web, mobile, and desktop applications. My passion lies in creating efficient, user-friendly, and scalable software solutions for businesses in Ghana and beyond.
+              I'm a software engineer with 4+ years of experience in building web, mobile, and desktop applications. My passion lies in creating efficient, user-friendly, and scalable software solutions for businesses in Ghana and beyond.
             </p>
             
             <div className="flex flex-wrap gap-4 items-center">
@@ -29,12 +29,12 @@ export function AboutSection() {
               <Separator orientation="vertical" className="h-6 bg-gray-600" />
               <div className="flex items-center space-x-2">
                 <GraduationCap className="h-5 w-5 text-ghana-gold" />
-                <span className="text-white">BETCH Degree</span>
+                <span className="text-white">Master's in Computer Science</span>
               </div>
               <Separator orientation="vertical" className="h-6 hidden sm:block bg-gray-600" />
               <div className="flex items-center space-x-2">
                 <Briefcase className="h-5 w-5 text-ghana-gold" />
-                <span className="text-white">3+ Years Experience</span>
+                <span className="text-white">4+ Years Experience</span>
               </div>
             </div>
             
@@ -43,6 +43,27 @@ export function AboutSection() {
               <p className="text-gray-300">
                 I believe in crafting solutions that not only meet current needs but are also scalable for future growth. With a strong foundation in multiple programming languages and frameworks, I can adapt to various project requirements and challenges.
               </p>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+              <div className="rounded-lg border border-zinc-700 bg-zinc-800/60 p-5 space-y-3">
+                <div className="flex items-center gap-2">
+                  <Eye className="h-5 w-5 text-ghana-gold" />
+                  <h3 className="text-lg font-bold text-white">My Vision</h3>
+                </div>
+                <p className="text-gray-300 text-sm">
+                  To be a leading Ghanaian software engineering brand delivering innovative, reliable technology solutions that empower businesses and communities across Africa and beyond.
+                </p>
+              </div>
+              <div className="rounded-lg border border-zinc-700 bg-zinc-800/60 p-5 space-y-3">
+                <div className="flex items-center gap-2">
+                  <Target className="h-5 w-5 text-ghana-gold" />
+                  <h3 className="text-lg font-bold text-white">My Mission</h3>
+                </div>
+                <p className="text-gray-300 text-sm">
+                  To design and build secure, scalable, user-friendly software that solves real-world problems, supports organizational growth, and creates lasting value for clients.
+                </p>
+              </div>
             </div>
           </div>
           
@@ -66,8 +87,9 @@ export function AboutSection() {
                 </div>
                 <h3 className="text-xl font-bold text-white">Education</h3>
                 <p className="text-gray-400">
-                  Bachelor of Technology in AI & ROBOTICS, with focused training in software development. <br/>
-                  HND In COMPUTER SCIENCE
+                  Master's in Computer Science.<br />
+                  BTECH in AI & Robotics.<br />
+                  HND in Computer Science.
                 </p>
               </CardContent>
             </Card>

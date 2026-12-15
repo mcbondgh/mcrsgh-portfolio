@@ -12,7 +12,7 @@ export function SkillsSection() {
     { name: "C#", icon: <Code2Icon className="h-7 w-7" />, level: 75 },
     { name: "HTML/CSS", icon: <LayoutIcon className="h-7 w-7" />, level: 90 },
     { name: "SQL", icon: <DatabaseIcon className="h-7 w-7" />, level: 85 },
-    { name: "React", icon: <SquareCodeIcon className="h-7 w-7" />, level: 70 },
+    { name: "Blazor Hybrid", icon: <SquareCodeIcon className="h-7 w-7" />, level: 70 },
     { name: "Mobile Dev", icon: <PhoneIcon className="h-7 w-7" />, level: 65 },
     { name: "Desktop Dev", icon: <LaptopIcon className="h-7 w-7" />, level: 75 },
   ];

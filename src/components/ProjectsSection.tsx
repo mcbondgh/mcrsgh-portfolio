@@ -1,15 +1,24 @@
-
 import { ArrowUpRight, FolderOpenDot } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 
+type Project = {
+  title: string;
+  description: string;
+  features: string[];
+  tech: string[];
+  url?: string;
+  ussd?: string;
+};
+
 export function ProjectsSection() {
-  const projects = [
+  const projects: Project[] = [
     {
       title: "School Management System",
       description: "Comprehensive system for managing student records, attendance, grades, and administrative tasks.",
       features: ["User management", "Grade tracking", "Attendance monitoring", "Reports generation"],
-      tech: ["Java", "MySQL", "JavaFX"]
+      tech: ["Java", "MySQL", "JavaFX"],
+      url: "https://kwegyiraggrey.com"
     },
     {
       title: "Block Factory Management",
@@ -21,19 +30,22 @@ export function ProjectsSection() {
       title: "Attendance System",
       description: "Digital solution for tracking employee or student attendance with reporting capabilities.",
       features: ["Real-time tracking", "Automated reports", "Leave management", "Mobile access"],
-      tech: ["Java", "Android", "SQLite"]
+      tech: ["Java", "Android", "SQLite"],
+      url: "https://attendance.mcrgh.com"
     },
     {
       title: "Auto Repair Shop System",
       description: "Management solution for vehicle repairs, parts inventory, and customer billing.",
       features: ["Repair tracking", "Parts inventory", "Customer database", "Invoice generation"],
-      tech: ["C#", ".NET", "SQL Server"]
+      tech: ["C#", ".NET", "SQL Server"],
+      url: "https://aliboatmotors.mcrgh.com"
     },
     {
-      title: "District School System",
+      title: "UCMAS District School System",
       description: "Centralized management tool for multiple schools within an educational district.",
       features: ["Multi-school management", "District-wide reporting", "Resource allocation", "Performance analytics"],
-      tech: ["Java", "Spring Boot", "MySQL"]
+      tech: ["Java", "Spring Boot", "MySQL"],
+      url: "https://ucmas.mcrgh.com"
     },
     {
       title: "Microcredit Loan Application",
@@ -45,13 +57,25 @@ export function ProjectsSection() {
       title: "Payment Platform",
       description: "A secure online payment gateway for receiving personal payments.",
       features: ["Secure transactions", "Transaction history"],
-      tech : ['PHP', 'JavaScript', 'MySQL', 'Stripe API']
+      tech: ["PHP", "JavaScript", "MySQL", "Stripe API"],
+      url: "https://pay.mcrgh.com",
+      ussd: "*415*2121#"
+    },
+    {
+      title: "Inn Register",
+      description: "Hotel management system for handling reservations, guest records, rooms, and billing.",
+      features: ["Reservation management", "Guest records", "Room tracking", "Billing"],
+      tech: ["PHP", "JavaScript", "MySQL"],
+      url: "https://innregister.mcrgh.com"
+    },
+    {
+      title: "Mobile Money Branch Manager System",
+      description: "Branch management solution for monitoring mobile money operations, transactions, and performance.",
+      features: ["Branch management", "Transaction tracking", "Agent oversight", "Performance reports"],
+      tech: ["PHP", "JavaScript", "MySQL"],
+      url: "https://ghmmbm.mcrgh.com"
     }
   ];
-
-  const openPaymentLink = () => {
-    window.open("https://pay.mcrgh.com", "_blank");
-  };
 
   return (
     <section id="projects" className="bg-zinc-900 section-padding">
@@ -67,25 +91,39 @@ export function ProjectsSection() {
             Here are some of the notable systems I've developed to solve real-world problems for businesses and institutions.
           </p>
         </div>
-        
+
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {projects.map((project, index) => (
-            <Card key={index} className="bg-zinc-800 border-none overflow-hidden card-hover">
+          {projects.map((project) => (
+            <Card key={project.title} className="bg-zinc-800 border-none overflow-hidden card-hover">
               <CardContent className="p-0">
                 <div className="p-6 space-y-4">
                   <div className="flex justify-between items-start">
                     <FolderOpenDot className="h-10 w-10 text-ghana-gold" />
-                    <Button variant="ghost" size="icon" className="text-white hover:text-ghana-gold hover:bg-transparent" onClick={openPaymentLink}>
-                      <ArrowUpRight className="h-5 w-5" />
-                    </Button>
+                    {project.url && (
+                      <Button variant="ghost" size="icon" className="text-white hover:text-ghana-gold hover:bg-transparent" asChild>
+                        <a
+                          href={project.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          aria-label={`Visit ${project.title}`}
+                        >
+                          <ArrowUpRight className="h-5 w-5" />
+                        </a>
+                      </Button>
+                    )}
                   </div>
                   <h3 className="text-xl font-bold text-white">{project.title}</h3>
                   <p className="text-gray-400 text-sm">{project.description}</p>
+                  {project.ussd && (
+                    <p className="text-sm text-gray-300">
+                      Or dial <span className="font-semibold text-ghana-gold">{project.ussd}</span>
+                    </p>
+                  )}
                   <div className="space-y-2">
                     <h4 className="text-sm font-medium text-ghana-gold">Key Features:</h4>
                     <ul className="text-sm text-gray-400 grid grid-cols-2 gap-x-2 gap-y-1">
-                      {project.features.map((feature, idx) => (
-                        <li key={idx} className="flex items-center">
+                      {project.features.map((feature) => (
+                        <li key={feature} className="flex items-center">
                           <span className="h-1.5 w-1.5 rounded-full bg-ghana-gold mr-2"></span>
                           {feature}
                         </li>
@@ -94,8 +132,8 @@ export function ProjectsSection() {
                   </div>
                 </div>
                 <div className="bg-zinc-900 p-4 flex flex-wrap gap-2">
-                  {project.tech.map((tech, idx) => (
-                    <div key={idx} className="px-3 py-1 text-xs bg-zinc-800 text-gray-300 rounded-full">
+                  {project.tech.map((tech) => (
+                    <div key={tech} className="px-3 py-1 text-xs bg-zinc-800 text-gray-300 rounded-full">
                       {tech}
                     </div>
                   ))}
@@ -103,12 +141,6 @@ export function ProjectsSection() {
               </CardContent>
             </Card>
           ))}
-        </div>
-        
-        <div className="flex justify-center mt-12">
-          {/* <Button variant="outline" className="border-ghana-gold text-ghana-gold hover:bg-ghana-gold hover:text-black">
-            View All Projects
-          </Button> */}
         </div>
       </div>
     </section>

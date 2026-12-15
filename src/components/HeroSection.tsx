@@ -10,13 +10,13 @@ export function HeroSection() {
           <div className="space-y-8 animate-fade-in">
             <div className="flex items-center space-x-2">
               <div className="w-10 h-[2px] bg-ghana-gold"></div>
-              <p className="text-ghana-gold font-medium">Full Stack Developer</p>
+              <p className="text-ghana-gold font-medium">Software Engineer</p>
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight">
               Hi, I'm <span className="text-ghana-gold">MCBOND</span>
             </h1>
             <p className="text-lg text-gray-300 max-w-xl">
-              Founder of MC's Republic Ghana, a passionate web developer with 3 years of experience building web, mobile, and desktop applications.
+              Founder of MC's Republic Ghana, a passionate software engineer with 4+ years of experience building web, mobile, and desktop applications.
             </p>
             {/* <div className="flex flex-wrap gap-4">
               <Button className="bg-ghana-gold text-black hover:bg-ghana-gold/90 hover:text-black" size="lg">
