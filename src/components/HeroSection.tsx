@@ -35,7 +35,7 @@ export function HeroSection() {
               <div className="absolute inset-0 rotate-[30deg] border-2 border-ghana-gold bg-black/30 rounded-lg animate-bounce-gentle" style={{ animationDelay: '0.5s' }}></div>
               <div className="absolute inset-0 rotate-[15deg] border-2 border-ghana-green bg-black/30 rounded-lg animate-bounce-gentle" style={{ animationDelay: '1s' }}></div>
               <div className="absolute inset-0 bg-gradient-to-br from-black/80 to-black/20 backdrop-blur-sm rounded-xl flex items-center justify-center p-5">
-                <img src="../public/hero_image.jpg" alt="Developer" className="rounded-lg object-cover w-full h-full" />
+                <img src="/hero_image.jpg" alt="Developer" className="rounded-lg object-cover w-full h-full" />
               </div>
             </div>
           </div>
